@@ -1,0 +1,13 @@
+{
+  "name": "travel-booking-app",
+  "version": "1.0.0",
+  "description": "Travel Booking Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "server": "cd backend && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run start\""
+  },
+  "author": "",
+  "license": "ISC"
+}
